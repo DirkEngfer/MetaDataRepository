@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_arm_adascog_glm",
+  "source_file": "RD.Table_14-3.01_R2.sas",
+  "source_blob_sha": "d96e0ff21468529a99b24ec1f87d1431a714f4a7",
+  "source_commit": "5f566b617e2dc14bedd7784939161698b04f8d85",
+  "notes": "Metadata-driven ARM code generator: looks up a display_id in an MDR index file to find a code file, then FOPEN/FREAD/FGET-streams that file's SAS text (a PROC GLM per Metadata_ARM_RD_Table_14-3.01_R2_code.txt) and executes it inline. The shipped runner uploads only autoexec.sas+script.sas, so the two lookup files (ARM_code_ADAS-Cog_summary_table.txt, Metadata_ARM_RD_Table_14-3.01_R2_code.txt) are inlined as DATALINES with identical content; a small mock ADQSADAS ADaM dataset was added matching the WHERE/CLASS/MODEL columns the generated PROC GLM reads. Also added a $ informat to display_id/path in the lookup INPUT statement (the original leaves them numeric, which silently breaks the lookup) so the dynamic-code-generation path this bundle demonstrates actually resolves and runs."
+}

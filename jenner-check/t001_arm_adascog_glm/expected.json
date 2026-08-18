@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T00:10:00Z",
+  "_captured_run_id": "r_cd639cc15be54b5aba55b1a015b54729",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote adqsadas (10 rows, 10 columns).",
+    "NOTE: PROC GLM data=ADQSADAS",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
