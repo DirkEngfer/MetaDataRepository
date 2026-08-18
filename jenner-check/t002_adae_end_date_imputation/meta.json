@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_adae_end_date_imputation",
+  "source_file": "adae.sas",
+  "source_blob_sha": "24448d9354f3832ad52d1cf0e6d48d38b1c6dec7",
+  "source_commit": "5f566b617e2dc14bedd7784939161698b04f8d85",
+  "notes": "Metadata-driven partial-date imputation: reads an MDR rule row (study|rulename|applicable_var|rule_short|description), and when the rule applies to AEENDTC with rule_short=Last_of_month, builds a 'day missing, month present -> last day of that month' code fragment into a macro variable that is inserted into the AE-processing DATA step. The shipped runner uploads only autoexec.sas+script.sas, so EndDayImputation.txt is inlined as DATALINES with identical content in place of the original FILENAME/INFILE read; a small mock AE dataset (partial SDTM end dates, --MMMYYYY form) replaces the original's 'set ...;' placeholder. The generated-code macro variable is built as a quoted string-literal concatenation rather than the original's %STR()-quoted form (equivalent once resolved), and a closing end; was added to properly terminate the do; block the fragment opens."
+}

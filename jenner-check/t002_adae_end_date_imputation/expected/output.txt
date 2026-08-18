@@ -1,0 +1,8 @@
+
+usubjid     aeterm      endd_     ienddt
+-------  ---------  ---------  ---------
+101-001  HEADACHE   --JUL2021  31JUL2021
+101-002  NAUSEA     15JUL2021          .
+101-003  DIZZINESS  --FEB2020  29FEB2020
+101-004  RASH       --SEP2021  30SEP2021
+
